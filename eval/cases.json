@@ -64,8 +64,8 @@
     },
     {
       "repo": "xou816/spot",
-      "expect": [{ "repo": "Diegovsky/riff", "as": "related" }],
-      "source": "README says to use riff. It's a separate repo.",
+      "expect": [{ "repo": "Riff-Developers/riff", "as": "related" }],
+      "source": "README says to use Diegovsky/riff, since moved to Riff-Developers/riff. It's a separate repo.",
       "baselines": { "githubForksPage": "miss", "forkFinder": "miss" }
     },
     {
